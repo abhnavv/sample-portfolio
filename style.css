@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* for avoidng the contetn overflow when padding value increases it increase the overall widht so can avoid by border-box dont use content-width */
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+    background-color: white;
+    height: 80px;
+    top: 0px;
+}
+section{
+    scroll-margin-top: 90px;
+}
+#mail{
+    text-decoration: none;
+    color: black;   
+}
+#mail:hover{
+    color: rgb(69, 53, 196);
+   
+}
+.links{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 0px 20px;
+    font-weight: bold;
+    /* pseudo class id used for styling to elemetns hover animations */
+
+
+}
+.links:hover{
+    color: rgb(253, 17, 17);
+    text-decoration: underline;
+}
+#home{
+    display: flex;
+    
+}
+.home-section{
+    height: 450px;
+    width: 50%;
+}
+#intro{
+    margin: 220px 80px;
+    text-align: justify;
+    font-size: large;
+}
+#download{
+    text-decoration: none;
+    background-color: rgb(0, 0, 0);
+    color: rgb(254, 254, 254);
+    border-radius: 30px;
+    padding: 20px;
+    font-family: "Chango", sans-serif;;
+}
+#lname{
+    color: rgb(222, 28, 76);
+}
+#fname{
+    font-family: "Molle", cursive;
+    font-weight: lighter;
+    font-size: 70px;
+}
+#description{
+    font-family: "Akaya Kanadaka", system-ui;
+}
+#download:hover{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid blueviolet;
+    color: rgb(0, 0, 0);
+}
+.home-images{
+    /* margin-top: 70px;
+    height: 400px; */
+    /* width: 20%; */
+    position: absolute;
+    transition: transform 2s;
+}
+#info{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#images{
+    top: 90px;
+    height: 30px;
+    position: relative;
+}
+#profileimag{
+   width: 50px;
+    height: fit-content;
+}
+
+.home-section:hover #profileimage{
+    transform: translateX(-30px);
+}
+.home-section:hover #bgcolor{
+    transform: translateY(-40px);
+}
+#about{
+    display: flex;
+}
+.about-section{
+    width: 40%;
+}
+#about-content{
+    position: relative;
+}
+#about-content h1{
+    font-family: "Akaya Kanadaka", system-ui;
+    color: brown;
+    align-items: center;
+    text-align: justify;
+    font-size: 100px;
+}
+#about-content p{
+    text-align: justify;
+}
+#about-content{
+    font-size: 20px;
+    font-family: "Sour Gummy", sans-serif;  
+}
+
+.skill-section video{
+    /* margin-left: 937px;
+    margin-top:-268px; */
+    height: 450px;
+    width: 100%;
+}
+#section-head{
+    text-align: center;
+    font-family: "Akaya Kanadaka", system-ui;
+    font-size:40px ;
+    
+      
+}
+#skill-content{
+    display: grid;
+        /* 1fr is the fractional width partition to split the grid into equal width */
+    grid-template-columns: repeat(2,1fr);
+    margin: 40px;
+    align-items: center;
+
+}
+.bar{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 40px 6px;
+}
+
+.base-bar{
+    height: .6em;
+    width: 100%;
+    background-color: black;
+    border-radius: .3em;
+    position: absolute;
+    bottom: 0;
+}
+#inner-bar1{
+    background-color: blueviolet;
+    width: 90%;
+}
+#inner-bar2{
+    background-color: blueviolet;
+    width: 85%;
+}
+#inner-bar3{
+    background-color: blueviolet;
+    width: 70%;
+}
+#contact-head{
+    font-family: "Sour Gummy", sans-serif;
+
+}
+#contact-head{
+    text-align: center;
+    padding-bottom: 70px;
+}
+#contact-display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+.icon{
+    height: 50px;
+    width: 50px;
+    background-color: rgba(255, 68, 0, 0.959);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -93px 30px;
+}
+.social{
+    font-size: 30px;
+    color: black;
+}
+.social:hover{
+    color: rgb(255, 255, 255);
+   
+}
+.icon:hover{
+    background-image: linear-gradient(to bottom right, white,yellow,orange,red,blue );
+    animation: rotate 3s;
+}
+
+/* @keyframes is used to provide animations */
+@keyframes rotate {
+    0% {transform: rotate(30deg)}
+    20% {transform: rotate(-30deg);}
+    50%{transform: rotate(30deg);}
+    80% {transform: rotate(-30deg);}
+    100%{transform: rotate(30deg);}
+   
+}
+footer{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    margin: 50px 0px;
+}
+#up-arrow{
+    float: right;
+    margin-left: -70px 10px 10px 0px;
+     
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 20px;
+}
+::-webkit-scrollbar-thumb{
+    background-color:rgb(0, 0, 0);
+    border-radius: 5px;
+}
+::-webkit-scrollbar-track{
+    background-color: rgb(217, 136, 136);
+}
